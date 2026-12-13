@@ -1,10 +1,10 @@
 # Day 1: Set up Python, Colab and GitHub
 
-What I built: ...
+What I built: A simple Python program using Google Colab.
 
-What it printed: ...
+What it printed: My name, today's date, internship goal and Python version (3.13.18).
 
-What I learned: ...
+What I learned: The basics of AI, ML and Generative AI, how to run Python programs in Google Colab and how to save files on GitHub.
 
 ![output](output_day1.png)
 
